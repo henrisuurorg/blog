@@ -1,7 +1,7 @@
 body {
   font-family: "Times New Roman", Times, serif;
   font-size: 16px;
-  max-width: 650px;
+  max-width: 75ch;
   margin: 70px 40px 25px;
   padding: 0;
   line-height: 1.4;
@@ -10,7 +10,7 @@ body {
 }
 
 h1 {
-  font-size: 1.2em;
+  font-size: 1.6em;
   margin-bottom: 0;
 }
 
@@ -28,6 +28,12 @@ hr {
 
 a {
   color: #00c;
+}
+
+.date {
+  color: #999;
+  font-size: 0.9em;
+  margin-top: 0.2em;
 }
 
 .back {
